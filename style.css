@@ -1,0 +1,27 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+#color-box {
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+    margin: 30px auto;
+}
+
+#change-color-btn {
+    padding: 12px 25px;
+    background-color: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
